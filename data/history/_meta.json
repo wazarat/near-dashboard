@@ -1,5 +1,5 @@
 {
-  "anchor": {"allowanceNear":"0.2393","date":"2026-12-25","reason":null,"status":"written","storageNear":"0.1100","txHash":"CJP1SKWu2BAnG8E8xbjtQWzFKfivZtFuwCMog2njgRdh","warning":null},
+  "anchor": {"allowanceNear":"0.2389","date":"2026-12-26","reason":null,"status":"written","storageNear":"0.1054","txHash":"Bbn7VZZXZMtJUTtcE3p3gdng1vxZ3cDQJayfebpBRiC1","warning":null},
   "cursors": {"bigquery":{"daily_chain":"2026-12-25","daily_gas":"2026-12-25","daily_receipts":"2026-12-25"},"intents":{"backfillDone":true,"lastDepositAddress":"0xb40B5134EF6B46b3c2A49C3BAD4d6e20618C6384","lastDepositMemo":null,"newestCreatedAt":"2026-12-26T10:29:52.000Z","oldestCreatedAt":"2025-03-27T08:56:14.000Z"},"llamaMissing":{}},
   "lastRun": "2026-12-26T10:33:25.024Z",
   "lastRunDate": "2026-12-26",
