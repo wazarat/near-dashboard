@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-25",
-  "aurora": {"totalAddresses":12629835,"totalBlocks":230616941,"totalTxns":82448762},
+  "asOf": "2026-12-26",
+  "aurora": {"totalAddresses":12630217,"totalBlocks":230755295,"totalTxns":82453459},
   "near": {"nodesOnline":371,"totalTxns":5487783077,"tps":3}
 }
