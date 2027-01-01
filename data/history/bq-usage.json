@@ -1,4 +1,4 @@
 {
   "backfills": [{"bytes":244490000000,"date":"2026-11-08","end":"2026-11-07","jobs":54,"perQuery":{"daily_chain":37900000000,"daily_receipts":206600000000},"source":"logs/bigquery-backfill.log","start":"2025-11-08"},{"bytes":97201122351,"date":"2026-11-13","end":"2025-11-07","jobs":24,"perQuery":{"daily_chain":97201122351},"start":"2024-12-10"},{"bytes":13321650890,"date":"2026-11-13","end":"2026-11-12","jobs":6,"perQuery":{"daily_receipts":13321650890},"start":"2026-10-07"}],
-  "daily": {"bytes":1983256556,"date":"2026-12-31","end":"2026-12-30","jobs":3,"perQuery":{"daily_chain":144371671,"daily_gas":746624354,"daily_receipts":1092260531},"start":"2026-12-28"}
+  "daily": {"bytes":2154422129,"date":"2027-01-01","end":"2026-12-31","jobs":3,"perQuery":{"daily_chain":156760067,"daily_gas":810473197,"daily_receipts":1187188865},"start":"2026-12-29"}
 }
